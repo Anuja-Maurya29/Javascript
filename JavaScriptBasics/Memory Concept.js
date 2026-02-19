@@ -1,0 +1,1 @@
+// js automatically allocates memory and frees it when not needed

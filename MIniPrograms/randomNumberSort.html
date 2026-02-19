@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(237, 164, 138);
+            
+        }
+        .container{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height:30vh;
+             gap:50px;
+        }
+        #btn{
+
+            background-color: crimson;
+            color: beige;
+            border-radius:15%;
+            font-size: 25px;
+        }
+       
+        #demo{
+            font-size: larger;
+            font-style: italic;
+            font-weight: bolder;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 title="sorts Numbers">Let's make a random Number sorter!</h1>
+        <p id="demo"></p>
+        <button onclick="numberSorter()"  id="btn">Click to sort</button>
+    </div>
+        <script defer>
+           
+
+                let nums=[40, 100, 1, 5, 25, 10];
+                document.getElementById("demo").innerHTML = nums.join(", ");
+                // let button = document.getElementById("btn");
+
+                function numberSorter(){
+                    nums.sort(function() {  return 0.5- Math.random()})
+                    document.getElementById("demo").innerHTML=nums.join(", ");
+                }
+            
+        
+        </script>
+</body>
+</html>
